@@ -1,0 +1,12 @@
+[package]
+name = "rswitcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Lightweight offline layout switcher and typo fixer for Windows"
+
+[dependencies]
+rswitcher-core = { path = "../rswitcher-core" }
+toml = { workspace = true }
+windows-sys = { workspace = true }

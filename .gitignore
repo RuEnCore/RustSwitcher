@@ -1,0 +1,6 @@
+/target
+/dist
+*.log
+data/dictionaries/*.txt
+!data/dictionaries/extra_ru.txt
+!data/dictionaries/extra_en.txt
